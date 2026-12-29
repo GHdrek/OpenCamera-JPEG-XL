@@ -140,3 +140,48 @@ Still required in Play Console (not included here)
 
 Source of the v1 application code is not this Open Camera tree. The private
 upload keystore is intentionally not published.
+
+
+OC-JXL cam v1.01 binary (30 December 2026)
+==========================================
+
+Update of the separate camera application described above. It is still not a
+build of this Open Camera tree, and the application source is still not
+published in this fork.
+
+Identity of the v1.01 APK
+-------------------------
+- File: oc-jxl-cam-release/OC-JXL-cam-v1.01.apk
+- Launcher name: JXL Camera
+- Package name: com.aistudio.jxlcamera.krmvxq (unchanged, so this updates v1)
+- versionName: 1.01
+- versionCode: 2
+- minSdk: 24
+- targetSdk / compileSdk: 37
+- Tag: v1.01
+- Branch: OC-JXL-cam
+- Permissions: android.permission.CAMERA, android.permission.RECORD_AUDIO,
+  and READ_EXTERNAL_STORAGE / WRITE_EXTERNAL_STORAGE only up to Android 9
+  (maxSdkVersion 28)
+
+Signing certificate (upload key). The private key is not in this repository.
+Same key as v1:
+- Alias: ocjxl
+- Subject: CN=OC-JXL cam, OU=OC-JXL, O=OC-JXL cam, C=US
+- SHA-256: 80:FE:B4:B9:47:15:D0:E8:ED:C9:BC:85:B2:BF:42:FE:40:4B:C1:4F:6B:60:37:A1:AA:B6:2D:80:44:67:E5:5D
+- SHA-1: 58:68:BB:02:EB:C4:B3:49:70:34:8A:02:56:14:43:5B:C5:14:C2:26
+- Valid: 2026-12-29 through 2054-05-16
+- Signature scheme: APK Signature Scheme v2 and v3
+
+Google Play
+------------
+Upload oc-jxl-cam-release/OC-JXL-cam-v1.01.apk as an update to the v1 listing.
+versionCode 2 is higher than v1. Declare the microphone permission (RECORD_AUDIO)
+in Data safety; v1 did not request it. A privacy-policy URL is still required.
+
+LICENSES/NOTICE.txt matches this v1.01 binary. The v1 APK keeps the 1.0 notice
+inside its own assets/licenses/NOTICE.txt.
+
+The Open Camera source in this repository remains GPL-3.0-or-later. That
+licence is not the licence of this APK.
+

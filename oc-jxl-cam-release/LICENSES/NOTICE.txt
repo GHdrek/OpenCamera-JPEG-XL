@@ -1,9 +1,9 @@
 OC-JXL cam — third-party notices
 =================================
-Application label: OC-JXL cam
+Application label: JXL Camera
 Package: com.aistudio.jxlcamera.krmvxq
-versionName: 1.0
-versionCode: 1
+versionName: 1.01
+versionCode: 2
 This file is shipped inside the APK (assets/licenses/NOTICE.txt) and next to
 it in the Git repository so a Google Play upload keeps the notices required
 by the libraries below.
