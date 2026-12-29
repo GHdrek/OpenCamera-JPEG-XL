@@ -1,0 +1,65 @@
+OC-JXL cam — third-party notices
+=================================
+Application label: OC-JXL cam
+Package: com.aistudio.jxlcamera.krmvxq
+versionName: 1.0
+versionCode: 1
+This file is shipped inside the APK (assets/licenses/NOTICE.txt) and next to
+it in the Git repository so a Google Play upload keeps the notices required
+by the libraries below.
+
+This binary is not Mark Harman's Open Camera and it is not a build of the
+Open Camera source tree in this repository (package
+io.github.isarrider.opencamera.jxl). That source tree stays under GPL-3.0-or-later;
+see gpl-3.0.txt and opencamera_source.txt. GPL-3.0 is not the licence of this
+APK. Do not select the Open Camera package name on Play, and do not expect this
+APK to update an install signed with certificate SHA-256
+8B:B9:F6:20:39:19:5A:8A:96:98:05:ED:4E:40:B0:E1:1E:A6:01:7C:34:B1:4F:01:63:89:83:12:9C:0B:60:28.
+
+Upload key certificate for this APK (private key is not published):
+  SHA-256: 80:FE:B4:B9:47:15:D0:E8:ED:C9:BC:85:B2:BF:42:FE:40:4B:C1:4F:6B:60:37:A1:AA:B6:2D:80:44:67:E5:5D
+  SHA-1:   58:68:BB:02:EB:C4:B3:49:70:34:8A:02:56:14:43:5B:C5:14:C2:26
+
+Components included in this APK
+-------------------------------
+
+Apache License, Version 2.0 — full text in Apache-2.0.txt
+  AndroidX Activity, Core, Lifecycle, CameraX (camera2, core, lifecycle, view),
+  Compose (UI, Material3, Material icons), DataStore, ExifInterface,
+  HeifWriter 1.2.0-alpha01.
+  Kotlin stdlib and kotlinx-coroutines.
+  Coil 2.7.0 (io.coil-kt:coil-compose).
+  io.github.awxkee:jxl-coder:2.6.1 (also 3-Clause BSD).
+  io.github.awxkee:avif-coder:3.0.0 (also 3-Clause BSD).
+  Copyright of each library belongs to its authors
+  (The Android Open Source Project, JetBrains, Coil contributors,
+  Radzivon Bartoshyk / awxkee, and others named in those projects).
+
+3-Clause BSD License — full text in BSD-3-Clause.txt
+  JPEG XL Project / libjxl and libjxl_cms, libjxl_threads
+  (Copyright (c) the JPEG XL Project Authors).
+  jxl-coder 2.6.1 and avif-coder 3.0.0, as declared by their publisher,
+  in addition to Apache-2.0.
+
+2-Clause BSD License — full text in BSD-2-Clause.txt
+  dav1d, shipped as libdav1d.so
+  (Copyright (c) VideoLAN and dav1d authors. All rights reserved.).
+
+MIT License — full text in MIT.txt
+  Brotli, shipped as libbrotlicommon.so, libbrotlidec.so, libbrotlienc.so
+  (Copyright (c) the Brotli Authors).
+
+Native objects confirmed in this APK: libjxl.so, libjxl_cms.so,
+libjxl_threads.so, libjxlcoder.so, libbrotli*.so, libcoder.so, libdav1d.so,
+plus AndroidX JNI helpers. No separate libx265 or libheif file is in this APK.
+Do not add a GPL claim for this binary unless you later confirm copyleft code
+inside libcoder.so; the published avif-coder 3.0.0 POM lists only Apache-2.0
+and 3-Clause BSD.
+
+Google Play
+------------
+Upload this APK with package com.aistudio.jxlcamera.krmvxq and the certificate
+above. You still have to fill Play Console yourself: Data safety, content
+rating, store listing under the name OC-JXL cam, and a privacy-policy URL.
+The app requests the camera permission (and legacy storage write up to
+Android 9). This repository does not contain a privacy policy.

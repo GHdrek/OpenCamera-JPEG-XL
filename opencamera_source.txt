@@ -58,3 +58,85 @@ Homepage: http://opencamera.org.uk/
 Google Play download: https://play.google.com/store/apps/details?id=net.sourceforge.opencamera
 
 Mark Harman 8 January 2025
+
+
+OC-JXL cam v1 binary (29 December 2026)
+=======================================
+
+This section was added on branch OC-JXL-cam for the signed binary tagged v1.
+It does not replace Mark Harman's notes above. Those notes still apply to the
+Open Camera source tree in this repository.
+
+The file oc-jxl-cam-release/OC-JXL-cam-v1.apk is not a build of this Open Camera
+tree. It is a separate camera application (display name "OC-JXL cam"). Do not
+list it on Google Play as Mark Harman's Open Camera
+(net.sourceforge.opencamera) and do not expect it to update an install of
+Open Camera JXL (io.github.isarrider.opencamera.jxl).
+
+Identity of the v1 APK
+----------------------
+- Launcher name: OC-JXL cam
+- Package name: com.aistudio.jxlcamera.krmvxq
+- versionName: 1.0
+- versionCode: 1
+- minSdk: 24
+- targetSdk / compileSdk: 37
+- Tag: v1
+- Branch: OC-JXL-cam
+- Permissions: android.permission.CAMERA, and WRITE_EXTERNAL_STORAGE only up
+  to Android 9 (maxSdkVersion 28)
+
+Signing certificate (upload key). The private key is not in this repository.
+- Alias: ocjxl
+- Subject: CN=OC-JXL cam, OU=OC-JXL, O=OC-JXL cam, C=US
+- SHA-256: 80:FE:B4:B9:47:15:D0:E8:ED:C9:BC:85:B2:BF:42:FE:40:4B:C1:4F:6B:60:37:A1:AA:B6:2D:80:44:67:E5:5D
+- SHA-1: 58:68:BB:02:EB:C4:B3:49:70:34:8A:02:56:14:43:5B:C5:14:C2:26
+- Valid: 2026-12-29 through 2054-05-16
+- Signature scheme: APK Signature Scheme v2 (and v3 on the v1 file)
+
+This is not the Open Camera JXL certificate documented in README.md
+(SHA-256 8B:B9:F6:20:39:19:5A:8A:96:98:05:ED:4E:40:B0:E1:1E:A6:01:7C:34:B1:4F:01:63:89:83:12:9C:0B:60:28).
+An install signed with that key cannot be updated by this APK, and this APK
+cannot be updated by a build signed with that key.
+
+Google Play
+------------
+Upload oc-jxl-cam-release/OC-JXL-cam-v1.apk. In Play Console use the package
+name and certificate above. Play App Signing will wrap it with Google's app
+signing key; keep this upload key offline. Losing it means you cannot ship
+updates to this listing.
+
+Licence texts for libraries inside that binary are in
+oc-jxl-cam-release/LICENSES/ and are also stored in the APK at
+assets/licenses/. Keep those files with any copy you distribute. Apache-2.0
+and BSD require the licence text to travel with the binary.
+
+The Open Camera source in this repository remains GPL-3.0-or-later
+(gpl-3.0.txt). That licence applies to this source tree. It does not, by
+itself, relicense the separate OC-JXL cam v1 APK. Do not tell Play that this
+APK is the GPL Open Camera binary.
+
+Third-party notices for the v1 APK
+----------------------------------
+- AndroidX (Activity, CameraX, Compose, Material3, Core, DataStore,
+  ExifInterface, Lifecycle, HeifWriter 1.2.0-alpha01) — Apache License 2.0
+- Kotlin stdlib and kotlinx-coroutines — Apache License 2.0
+- Coil 2.7.0 (io.coil-kt:coil-compose) — Apache License 2.0
+- io.github.awxkee:jxl-coder:2.6.1 — Apache License 2.0 and 3-Clause BSD.
+  Native code includes libjxl (JPEG XL Project, 3-Clause BSD) and Brotli (MIT).
+- io.github.awxkee:avif-coder:3.0.0 — Apache License 2.0 and 3-Clause BSD.
+  Ships libdav1d (2-Clause BSD) and libcoder.so. No separate libx265 or
+  libheif object is in this APK. The publisher's POM does not declare GPL.
+
+Full texts: oc-jxl-cam-release/LICENSES/
+
+Still required in Play Console (not included here)
+---------------------------------------------------
+- Privacy policy URL. The camera permission is sensitive. This repository does
+  not add a privacy policy. Write one that matches what the app actually does
+  before you submit.
+- Data safety form, content rating, and a store listing under the name
+  OC-JXL cam, not "Open Camera".
+
+Source of the v1 application code is not this Open Camera tree. The private
+upload keystore is intentionally not published.
