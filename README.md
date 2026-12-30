@@ -1,3 +1,12 @@
+> **⚠️ Warning — Newer releases available**
+>
+> This `main` / stable branch is based on an earlier OpenCamera-JPEG-XL fork. Newer builds exist:
+>
+> - **Own OC-JXL builds** (GrapheneOS-compatible, compiled & signed): see the [`OC-JXL-cam`](https://github.com/GHdrek/OpenCamera-JPEG-XL/tree/OC-JXL-cam) branch and its APKs in `oc-jxl-cam-release/` (e.g. `OC-JXL-cam-v1.02.apk`).
+> - **Upstream-style 1.57-jxl.3** by the fork contributor [isarrider](https://github.com/isarrider/OpenCamera-JPEG-XL): [v1.57-jxl.3 release](https://github.com/isarrider/OpenCamera-JPEG-XL/releases/tag/v1.57-jxl.3) (and related tags). That fork has more features, direct YUV capture, better EXIF handling, in-app update checks, etc.
+>
+> Prefer one of those if you want the latest improvements. This branch remains for reference / the original extended-formats work.
+
 # OpenCamera - Extended Formats Edition
 
 This repository is a friendly fork of the main [OpenCamera](https://sourceforge.net/projects/opencamera/) project, introducing support for modern, high-efficiency image formats. The goal is to merge into OpenCamera when it is good enough.
