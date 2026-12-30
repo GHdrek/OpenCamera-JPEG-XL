@@ -185,3 +185,26 @@ inside its own assets/licenses/NOTICE.txt.
 The Open Camera source in this repository remains GPL-3.0-or-later. That
 licence is not the licence of this APK.
 
+
+OC-JXL cam v1.02 binary (30 December 2026)
+==========================================
+
+Update of the separate camera application described above.
+
+Identity of the v1.02 APK
+-------------------------
+- File: oc-jxl-cam-release/OC-JXL-cam-v1.02.apk
+- Launcher name: JXL Camera
+- Package name: com.aistudio.jxlcamera.krmvxq (unchanged, updates v1 / v1.01)
+- versionName: 1.02
+- versionCode: 3
+- minSdk: 24
+- targetSdk / compileSdk: 37
+- Tag: v1.02
+- Branch: OC-JXL-cam
+- Permissions: android.permission.CAMERA, android.permission.RECORD_AUDIO,
+  and WRITE_EXTERNAL_STORAGE only up to Android 9 (maxSdkVersion 28)
+
+Signing certificate (upload key): same key as v1 and v1.01.
+- SHA-256: 80:FE:B4:B9:47:15:D0:E8:ED:C9:BC:85:B2:BF:42:FE:40:4B:C1:4F:6B:60:37:A1:AA:B6:2D:80:44:67:E5:5D
+

@@ -37,3 +37,4 @@ screenshot*.png
 # Other APKs stay ignored.
 !oc-jxl-cam-release/OC-JXL-cam-v1.apk
 !oc-jxl-cam-release/OC-JXL-cam-v1.01.apk
+!oc-jxl-cam-release/OC-JXL-cam-v1.02.apk
