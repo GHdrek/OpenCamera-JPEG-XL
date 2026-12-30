@@ -27,9 +27,13 @@ of package com.aistudio.jxlcamera.krmvxq. Changes in v1.02:
 - Added color formats (sRGB, Display P3, DCI-P3, BT.2020, Grayscale; RGB/RGBA/F16
   and YUV 4:4:4 / 4:2:2 / 4:2:0) and Open Camera color effects.
 - Fixed autofocus (continuous AF on bind, tap-to-focus future state, manual focus).
-- Restored Open Camera settings: White Balance, Scene Mode, EV, ISO, Shutter,
-  AE/AWB Lock, DRO/HDR/NR/Expo Bracketing, RAW/DNG, Timer, Burst, Resolution,
-  and Front Camera Mirror.
+- Restored Open Camera settings & separate Camera Adjusters sheet:
+  - Camera Adjusters (HUD Tune button): Photo Mode (Standard/DRO/HDR/NR/Expo
+    Bracketing), Self-Timer & Burst, ISO/Shutter/EV, AE/AWB Lock, Scene Mode,
+    Color Effect, White Balance, and Focus Mode.
+  - Settings (HUD Gear button): Image/Video Format, Quality, JXL Effort, Color
+    Spaces & Pixel/Chroma Formats, RAW/DNG, Photo Resolution, Front Mirror,
+    Record Audio, YUV Capture, Direct Transcode, EXIF, Strip GPS, and Grid.
 
 Previous: v1.01
 ---------------
