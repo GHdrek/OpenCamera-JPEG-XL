@@ -5,7 +5,30 @@ Signed release APKs for Google Play. Branch: OC-JXL-cam.
 These APKs are not a build of the Open Camera source in this repository.
 See opencamera_source.txt.
 
-Current: v1.04
+Current: v1.05
+--------------
+
+  OC-JXL-cam-v1.05.apk
+  Tag: v1.05
+
+  Label:        JXL Camera
+  Package:      com.aistudio.jxlcamera.krmvxq
+  versionName:  1.05
+  versionCode:  6
+  minSdk:       24
+  targetSdk:    37
+  Cert SHA-256: 80:FE:B4:B9:47:15:D0:E8:ED:C9:BC:85:B2:BF:42:FE:40:4B:C1:4F:6B:60:37:A1:AA:B6:2D:80:44:67:E5:5D
+
+Same upload certificate as v1–v1.04. Changes in v1.05 (performance/latency):
+- Live histogram: preview frame downscaled to 160 px wide before analysis,
+  sampling interval 260 ms -> 500 ms, and paused during burst/encoding to
+  cut main-thread jank and GC churn at the shutter.
+- Pipeline diagnostics throttled to 500 ms so the camera screen no longer
+  recomposes on every capture-pipeline step (smoother capture/burst).
+- Horizon level only updates UI on >0.1° change (fewer recompositions).
+
+Previous: v1.04
+
 --------------
 
   OC-JXL-cam-v1.04.apk
