@@ -208,3 +208,50 @@ Identity of the v1.02 APK
 Signing certificate (upload key): same key as v1 and v1.01.
 - SHA-256: 80:FE:B4:B9:47:15:D0:E8:ED:C9:BC:85:B2:BF:42:FE:40:4B:C1:4F:6B:60:37:A1:AA:B6:2D:80:44:67:E5:5D
 
+
+OC-JXL cam v1.03 binary (30 December 2026)
+==========================================
+
+Update of the separate camera application described above.
+
+Identity of the v1.03 APK
+-------------------------
+- File: oc-jxl-cam-release/OC-JXL-cam-v1.03.apk
+- Launcher name: JXL Camera
+- Package name: com.aistudio.jxlcamera.krmvxq (unchanged, updates v1–v1.02)
+- versionName: 1.03
+- versionCode: 4
+- minSdk: 24
+- targetSdk / compileSdk: 37
+- Tag: v1.03
+- Branch: OC-JXL-cam
+- Permissions: android.permission.CAMERA, android.permission.RECORD_AUDIO,
+  and WRITE_EXTERNAL_STORAGE only up to Android 9 (maxSdkVersion 28)
+
+Signing certificate (upload key): same key as v1–v1.02.
+- SHA-256: 80:FE:B4:B9:47:15:D0:E8:ED:C9:BC:85:B2:BF:42:FE:40:4B:C1:4F:6B:60:37:A1:AA:B6:2D:80:44:67:E5:5D
+
+
+OC-JXL cam v1.04 binary (31 December 2026)
+==========================================
+
+Update of the separate camera application described above.
+
+Identity of the v1.04 APK
+-------------------------
+- File: oc-jxl-cam-release/OC-JXL-cam-v1.04.apk
+- Launcher name: JXL Camera
+- Package name: com.aistudio.jxlcamera.krmvxq (unchanged, updates v1–v1.03)
+- versionName: 1.04
+- versionCode: 5
+- minSdk: 24
+- targetSdk / compileSdk: 37
+- Tag: v1.04
+- Branch: OC-JXL-cam
+- Permissions: android.permission.CAMERA, android.permission.RECORD_AUDIO,
+  and WRITE_EXTERNAL_STORAGE only up to Android 9 (maxSdkVersion 28)
+
+Signing certificate (upload key): same key as v1–v1.03.
+- SHA-256: 80:FE:B4:B9:47:15:D0:E8:ED:C9:BC:85:B2:BF:42:FE:40:4B:C1:4F:6B:60:37:A1:AA:B6:2D:80:44:67:E5:5D
+
+

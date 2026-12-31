@@ -35,6 +35,4 @@ screenshot*.png
 
 # Signed OC-JXL cam Play binary (licence bundle lives beside it).
 # Other APKs stay ignored.
-!oc-jxl-cam-release/OC-JXL-cam-v1.apk
-!oc-jxl-cam-release/OC-JXL-cam-v1.01.apk
-!oc-jxl-cam-release/OC-JXL-cam-v1.02.apk
+!oc-jxl-cam-release/OC-JXL-cam-*.apk

@@ -5,8 +5,59 @@ Signed release APKs for Google Play. Branch: OC-JXL-cam.
 These APKs are not a build of the Open Camera source in this repository.
 See opencamera_source.txt.
 
-Current: v1.02
+Current: v1.04
 --------------
+
+  OC-JXL-cam-v1.04.apk
+  Tag: v1.04
+
+  Label:        JXL Camera
+  Package:      com.aistudio.jxlcamera.krmvxq
+  versionName:  1.04
+  versionCode:  5
+  minSdk:       24
+  targetSdk:    37
+  Cert SHA-256: 80:FE:B4:B9:47:15:D0:E8:ED:C9:BC:85:B2:BF:42:FE:40:4B:C1:4F:6B:60:37:A1:AA:B6:2D:80:44:67:E5:5D
+
+Same upload certificate as v1–v1.03, so Play can accept this as an update
+of package com.aistudio.jxlcamera.krmvxq. Changes in v1.04:
+- Hardware volume keys (Shutter / Zoom / System Volume) when Camera is active.
+- Toggleable live luminance histogram (32-bin, off-main-thread) and horizon
+  tilt level overlay (green when within ±1.5°).
+- Video resolution (720p HD / 1080p FHD / 4K UHD) and frame rate (30 / 60 fps)
+  probed from Camera2 capabilities, with automatic bitrate scaling.
+- Physical back-lens switcher when multiple back lenses are exposed.
+- Long-press shutter for quick 5-shot burst and double-tap viewfinder to flip
+  camera (toggleable).
+- Visual A/B split-slider comparator in Gallery with synchronized pinch-to-zoom.
+- Batch convert up to 25 existing photos to JXL / active format with progress
+  and space-saved summary.
+- Custom save folder (DCIM / Movies) and optional filename prefix.
+- Independent Shutter Sound and Haptic Feedback toggles.
+- Keep Screen On and Outdoor Brightness Boost (100% viewfinder brightness) with
+  a MAX BRIGHT status pill.
+- New Settings → Presets tab with 5 one-tap profiles (Daylight JXL, Low Light,
+  Lossless Archive, Compact Share, Cinema Video) plus JSON preset export/import.
+
+Previous: v1.03
+---------------
+
+  OC-JXL-cam-v1.03.apk
+  Tag: v1.03
+  Label:        JXL Camera
+  versionName:  1.03
+  versionCode:  4
+  Same package and certificate. Changes in v1.03:
+  - Video bitrate selector (Auto, 4–50 Mbps) + live video HUD pill.
+  - Import preview bottom sheet with dimensions, size, and EXIF summary.
+  - Horizontal EV swipe gesture with centered EV bar HUD.
+  - Electronic Stabilization (EIS) toggle + EIS OFF HUD pill.
+  - Category tabs and rounded card grouping in Adjusters and Settings, one-tap
+    Adjusters Reset, quick zoom presets, click-to-reset 1.0x pill, clickable
+    status pills, haptic feedback, and Gallery tab naming.
+
+Previous: v1.02
+---------------
 
   OC-JXL-cam-v1.02.apk
   Tag: v1.02
