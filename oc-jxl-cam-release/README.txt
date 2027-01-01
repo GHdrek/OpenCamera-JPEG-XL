@@ -5,8 +5,49 @@ Signed release APKs for Google Play. Branch: OC-JXL-cam.
 These APKs are not a build of the Open Camera source in this repository.
 See opencamera_source.txt.
 
-Current: v1.05
+Current: v1.06
 --------------
+
+  OC-JXL-cam-v1.06.apk
+  Tag: v1.06
+
+  Label:        JXL Camera
+  Package:      com.aistudio.jxlcamera.krmvxq
+  versionName:  1.06
+  versionCode:  7
+  minSdk:       24
+  targetSdk:    37
+  Size:         46,006,115 bytes (44 MB, ~29% smaller via R8 + resource shrinking)
+  Cert SHA-256: 80:FE:B4:B9:47:15:D0:E8:ED:C9:BC:85:B2:BF:42:FE:40:4B:C1:4F:6B:60:37:A1:AA:B6:2D:80:44:67:E5:5D
+
+Same upload certificate as v1–v1.05. Changes in v1.06:
+- Zero-Shutter-Lag & 10-bit HDR Improvements: Optional Zero-Shutter-Lag capture
+  mode, expanded 10-bit HLG10/HDR10 probing across Camera2/EncoderProfiles, and
+  a 3-step HDR surface bind fallback ladder.
+- Pipeline, EXIF & Gallery Upgrades: GPS-only EXIF stripping (preserving camera
+  metadata while preventing JXL jbrd GPS leaks), API 29+ WebP/PNG EXIF embedding,
+  stage-by-stage Bitmap recycling, dynamic decode limits, thread-safe MediaStore
+  and VideoRecorder engines, bounded capture queue backpressure fixes, lazy EXIF
+  loading with read deduplication, and 1x–4x pinch/zoom preview in Gallery.
+- Camera UX & Gestures: Pinch-to-zoom default mode alongside brightness/contrast,
+  zoom preservation across same-lens rebinds, quick zoom presets alongside the
+  multi-lens switcher, delayed tap-to-AF with double-tap flip, AE/AWB-only tap
+  metering in Manual/Infinity focus, deferred video start until mic permission
+  resolves, video HUD parity (AF, ISO, Color Effect, AE-L, AWB-L), and category
+  routing from HUD pills.
+- R8 Optimization & APK Shrink: Enabled R8 minification, resource shrinking, and
+  JNI keep rules for JXL/AVIF/HEIF encoders — shrinking the signed release APK
+  from 61.7 MB to 44 MB (~29% reduction).
+- Stability, Lint & Thumbnail Fixes: Fixed API 33 crash guards for Android 7–12
+  (EncoderProfiles.VideoProfile.getHdrFormat and InputStream.readNBytes), added
+  explicit location permission check + SecurityException guard, fixed
+  StringFormatInvalid and thread-unsafe SimpleDateFormat / ConstantLocale issues,
+  downscaled AVIF previews to avoid OOM, enabled universal 256px shutter
+  thumbnails (including cold-start), and guarded camera/mode switches during
+  recording transitions.
+
+Previous: v1.05
+---------------
 
   OC-JXL-cam-v1.05.apk
   Tag: v1.05
