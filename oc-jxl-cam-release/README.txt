@@ -19,13 +19,29 @@ Current: v1.05
   targetSdk:    37
   Cert SHA-256: 80:FE:B4:B9:47:15:D0:E8:ED:C9:BC:85:B2:BF:42:FE:40:4B:C1:4F:6B:60:37:A1:AA:B6:2D:80:44:67:E5:5D
 
-Same upload certificate as v1–v1.04. Changes in v1.05 (performance/latency):
-- Live histogram: preview frame downscaled to 160 px wide before analysis,
-  sampling interval 260 ms -> 500 ms, and paused during burst/encoding to
-  cut main-thread jank and GC churn at the shutter.
-- Pipeline diagnostics throttled to 500 ms so the camera screen no longer
-  recomposes on every capture-pipeline step (smoother capture/burst).
-- Horizon level only updates UI on >0.1° change (fewer recompositions).
+Same upload certificate as v1–v1.04. Changes in v1.05:
+- Presets First & Custom Saved Presets: Presets is now the first tab in
+  Settings; save, overwrite, delete, and apply custom shooting presets with
+  live active-preset badge detection.
+- Torch, Live GPS Geotagging & Photo Stamp: Dedicated Torch flash mode, live
+  GPS coordinates embedded into EXIF/JXL when Location Tagging is enabled
+  (respecting Strip GPS), and configurable Photo Stamp watermark (Date/Time,
+  EXIF, GPS, custom text).
+- JXL Compatibility & Coding Controls: Share JXL as JPEG and lossless JPEG
+  reconstruction (jbrd) where available, plus JXL coding mode (Auto / VarDCT /
+  Modular) and decode speed tiers.
+- Video Recording Upgrades: Pause/Resume recording, take photo snapshots while
+  recording (with synthesized EXIF/GPS), 24 fps Cinema mode, 10-bit HLG10/HDR10
+  HDR profiles (when advertised by Camera2 + HEVC), selectable audio source /
+  stereo / unprocessed mic & audio bitrate (64–320 kbps), Timelapse mode
+  (2x/5x/10x/30x), and Max Duration clip limits with optional Auto-Restart
+  segment rollover (_part2, ...).
+- Performance & GUI Responsiveness: Deferred horizon level (~16 Hz) and live
+  histogram (2 Hz) reads into draw/leaf Compose scopes to eliminate
+  full-viewfinder recompositions, hoisted scrim brushes, removed redundant
+  histogram bitmap downscale and paused polling during burst/encoding/video
+  recording, and throttled intermediate pipeline diagnostics while keeping
+  initial load and queue-clear updates immediate.
 
 Previous: v1.04
 
